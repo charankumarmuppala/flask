@@ -335,9 +335,9 @@ If this repository helped you learn Flask, consider giving it a ⭐ on GitHub.
 
 # 👨‍💻 Author
 
-**Gagan Rajput**
+**Muppala Charan Kumar**
 
 GitHub:
-https://github.com/Gagan47raj
+https://github.com/charankumarmuppala
 
 Happy Coding! 🚀
